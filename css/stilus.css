@@ -80,7 +80,7 @@ a:focus-visible, .gomb:focus-visible, input:focus-visible, select:focus-visible,
   border-bottom: 1px solid var(--hatter);
 }
 
-.menu-lista a:hover, .menu-lista a.aktiv { color: var(--arany-vilagos); border-bottom-color: var(--arany); }
+.menu-lista a:hover, .menu-lista a[aria-current="page"] { color: var(--arany-vilagos); border-bottom-color: var(--arany); }
 .lablec { border-top: 1px solid var(--szegely); text-align: center; padding: 1.35rem 1rem; font-size: 0.78rem; }
 
 /* Oldalsáv, kártyák és keretes dobozok */
@@ -181,7 +181,7 @@ input[type="text"], input[type="email"], input[type="number"], select, textarea 
 }
 
 .tablazat-gorgetheto { overflow-x: auto; }
-.tabla { width: 100%; border-collapse: collapse; }
+.tabla { width: 100%; min-width: 32rem; border-collapse: collapse; }
 .tabla caption { text-align: left; padding-bottom: 0.5rem; }
 .tabla th, .tabla td { border-bottom: 1px solid var(--szegely); padding: 0.65rem 0.55rem; text-align: left; }
 .tabla th { border-bottom-color: var(--arany); }

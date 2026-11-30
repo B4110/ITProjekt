@@ -22,7 +22,7 @@ async function osszesKoktelBetoltese() {
     szures();
   } catch (hiba) {
     console.error(hiba);
-    osszesItal = tartalekItalok.slice();
+    osszesItal = tartalekItalok;
     alapanyagListakEpitese(osszesItal, szures);
     szures();
     uzenet("Offline tartalék adatok betöltve (3 db koktél)");
